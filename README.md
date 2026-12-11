@@ -35,5 +35,5 @@ Extract the entire Windows x64 release ZIP into one folder and double-click `Rou
 
 ## Pair and acknowledgments
 
-- Pair members — **[Enter both students' full names before submitting]**
-- The instructor supplied the RouteWatch starter, HubLink local service, fixtures, and test specifications. OpenAI Codex assisted with the repairs, xUnit tests, verification, publishing, and documentation.
+- Pair members — **Wendell Hope Pasqui and Hannah Christine Rapal**
+- ChatGPT and Claude was used during the development.
