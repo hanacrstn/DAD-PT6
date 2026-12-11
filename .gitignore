@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+TestResults/
+publish/
+*.user
+*.db
+*.db-shm
+*.db-wal
